@@ -42,7 +42,14 @@ keeps the README of `data/` and `models/` and ignores their content.
 
 ## License
 
-The code and the documentation of this repository have the license GPL-3.0 (see
-[LICENSE](LICENSE)). The licenses of the dataset and of the public weights are in
-[docs/findings/datasets.md](docs/findings/datasets.md) and
-[docs/findings/methods.md](docs/findings/methods.md).
+The code and the documentation of this repository have the MIT license (see
+[LICENSE](LICENSE)).
+
+Model weights and datasets are not part of this repository. Each one keeps its own license:
+
+| Material | License | Record |
+| --- | --- | --- |
+| Public RawNIND UtNet2 weights | GPL-3.0 and CC BY 4.0 | [docs/findings/methods.md](docs/findings/methods.md) |
+| Weights that the lab fine-tunes and publishes | GPL-3.0 | [docs/findings/datasets.md](docs/findings/datasets.md) |
+| RawNIND dataset | CC BY-SA 4.0 | [docs/findings/datasets.md](docs/findings/datasets.md) |
+| Authors' code `rawnind_jddc` (a separate clone that the scripts load) | GPL-3.0 | [scripts/reference_measurement/README.md](scripts/reference_measurement/README.md) |
